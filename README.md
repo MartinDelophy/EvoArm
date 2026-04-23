@@ -14,6 +14,16 @@
 
 本项目是一个交互式的机器人抓取仿真系统，通过 MuJoCo 物理引擎模拟真实的机械臂操作环境。系统采用 **Franka Emika Panda** 风格的 2 自由度机械臂，配合平行夹爪，在桌面上执行目标物体的抓取任务。
 
+### 界面预览
+
+<p align="center">
+  <img src="assets/init.png" alt="初始状态" width="45%">
+  <img src="assets/grab.png" alt="抓取状态" width="45%">
+</p>
+<p align="center">
+  <em>左图：初始状态 | 右图：抓取成功状态</em>
+</p>
+
 ### 核心特性
 
 - **物理仿真**: 基于 MuJoCo 的高精度刚体动力学模拟
